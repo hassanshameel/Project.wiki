@@ -27,4 +27,4 @@ E.	Strategy –
        i.	Increase in-app purchases revenue by 15% over the next year by introducing new premium features. 
        ii.	Increase overall application and software revenue by 25% over the next 2 years by testing and implementing subscription models. 
 
-F.	Slogan – Unleash your potential with the help of our experts.
+F.	**Slogan** – Unleash your potential with the help of our experts. 
