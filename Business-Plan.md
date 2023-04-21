@@ -10,6 +10,10 @@ B.	Long term vision statement –
 
 C.	External opportunities – Funding opportunities could be with a Venture Capitalist such as [Accel](https://www.accel.com/). Accel invests in early-stage technology companies across a variety of industries. With their focus on software and mobile applications. Our company will be a great fit. Also collaborating with local companies like [PS Premium Trade LLC](https://www.psptrade.net/) for app and web development and helping with search engine optimization to get the website, app and software more traffic on google. 
 
+D. Teams 
+
+Shameel Hassan is a Data Analyst at La Terra Fina. Prior to joining La Terra Fina, Shameel Hassan was Business Banker for U.S. Bank covering the San Francisco East Bay area and has over 5 years of experience in the financial sector. Shameel was also a Project Manager, working with Government officials and NGOs in Papua New Guinea to help with HIV/AIDS awareness campaigns. With his team, Shameel was able to help the Papua New Guinea government build medical facilities in districts which had a high affected rate. Shameel is also involved with Digital Marketing and owns a business which offers digital marketing services, such as SEO work and social media management and paid advertising. Shameel completed his Associates Degree in Computer Science from Diablo Valley College and transferred to Cal State East Bay, currently completing his bachelor’s degree in Computer Science.
+
 E.	Strategy – 
        a.	Objective – Increase User Engagement and Retention: 
        i.	Increase monthly active users over the next year by 20% by optimizing app store search and search engine optimization, increasing app and 
