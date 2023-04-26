@@ -1,4 +1,5 @@
-Core Items
+Core Items:
+
 	Integrity: emphasizes the importance of honesty and transparency in all business dealings. It may prohibit lying, cheating, or stealing, and may require employees to disclose any conflicts of interest or potential ethical dilemmas.
 
         Respect: focuses on treating all stakeholders with respect and dignity, regardless of their background or position. It may prohibit discrimination or harassment based on factors such as race, gender, religion, or sexual orientation, and may require employees to create a safe and inclusive work environment.
@@ -12,6 +13,20 @@ Core Items
          Conflict of interest: requires employees to disclose any potential conflicts of interest, such as outside business activities or personal relationships with clients or vendors. It may prohibit certain types of activities that could create a conflict of interest, or require employees to recuse themselves from certain business dealings.
 
          Professionalism: emphasizes the importance of maintaining a professional demeanor and representing the company in a positive light. It may require employees to dress appropriately, avoid inappropriate language or behavior, and use respectful and professional communication with all stakeholders.
+
+         Honesty: an important characteristic to have in the company that builds trust between all individuals involved. Helps communication between the employees and the business. It allows the company to have transparency with the customers and employees, providing all of the necessary information regarding the company.
+
+         Fairness: Personal beliefs and biases should be avoided in any decision regarding the business. The company will ensure there is a fair chance for everyone to grow within the company.
+
+
+         Diversity in the workplace: the company must strive for equality by hiring/employing workers of different genders, races, backgrounds, and social groups. Diversity also allows for various ideas and thinking patterns.
+
+
+        Loyalty for commitments: Any and all disagreements should be taken care of away from customers/ public eyes. The company should respect the commitments and agreements made to employees. Employees are expected to be loyal to the company and promote the company in a positive light.
+
+
+        Prioritizing customer needs: The company must offer the best services they are capable of based on the customers' needs. This could be done by offering a refund or trial period for the customer to ensure that the product is up to their standards. Establishes trust between the company and customers.
+
 
 Board 
 -	Trisha Gee is a software engineer and developer advocate who has made significant contributions to the Java development community. She is currently the Director of Developer Experience at MongoDB, a popular database platform. Gee has been passionate about computer programming since a young age and began her career as a Java developer in the financial industry. She has also worked in the healthcare and telecommunications industries. Her experience working on large-scale systems has given her a deep understanding of the challenges involved in building and maintaining complex software.
