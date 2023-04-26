@@ -1,6 +1,6 @@
 Core Items:
 
-	Integrity: emphasizes the importance of honesty and transparency in all business dealings. It may prohibit lying, cheating, or stealing, and may require employees to disclose any conflicts of interest or potential ethical dilemmas.
+	      Integrity: emphasizes the importance of honesty and transparency in all business dealings. It may prohibit lying, cheating, or stealing, and may require employees to disclose any conflicts of interest or potential ethical dilemmas.
 
         Respect: focuses on treating all stakeholders with respect and dignity, regardless of their background or position. It may prohibit discrimination or harassment based on factors such as race, gender, religion, or sexual orientation, and may require employees to create a safe and inclusive work environment.
 
