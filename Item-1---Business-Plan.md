@@ -15,6 +15,9 @@ D. Teams
 
 Shameel Hassan is a Data Analyst at La Terra Fina. Prior to joining La Terra Fina, Shameel Hassan was Business Banker for U.S. Bank covering the San Francisco East Bay area and has over 5 years of experience in the financial sector. Shameel was also a Project Manager, working with Government officials and NGOs in Papua New Guinea to help with HIV/AIDS awareness campaigns. With his team, Shameel was able to help the Papua New Guinea government build medical facilities in districts which had a high affected rate. Shameel is also involved with Digital Marketing and owns a business which offers digital marketing services, such as SEO work and social media management and paid advertising. Shameel completed his Associates Degree in Computer Science from Diablo Valley College and transferred to Cal State East Bay, currently completing his bachelor’s degree in Computer Science.
 
+
+Nataly Espinoza is a Computer Science major at California State University of East Bay. She is working towards earning her Bachelor’s degree and is estimated to graduate in the year 2026. Espinoza has spent a large portion of her life working with children in child care and understands developmental procedures exhibited by first-time learners of a variety of topics. Equally important, Espinoza has experience working in finance and understands budgeting and the importance of organization within business with both incoming and outgoing financial information. She is dedicated to the facilitation of the youth into higher education, particularly in the field of computer science and technology. Espinoza has served as a leader figure among a variety of groups campaigning for change in her community. 
+
 E.	Strategy – 
        
        a.	Objective – Increase User Engagement and Retention: 
