@@ -1,6 +1,6 @@
 Core Items:
 
-	    Integrity: emphasizes the importance of honesty and transparency in all business dealings. It may prohibit lying, cheating, or stealing, and may require employees to disclose any conflicts of interest or potential ethical dilemmas.
+	   Integrity: emphasizes the importance of honesty and transparency in all business dealings. It may prohibit lying, cheating, or stealing, and may require employees to disclose any conflicts of interest or potential ethical dilemmas.
 
          Respect: focuses on treating all stakeholders with respect and dignity, regardless of their background or position. It may prohibit discrimination or harassment based on factors such as race, gender, religion, or sexual orientation, and may require employees to create a safe and inclusive work environment.
 
@@ -18,12 +18,9 @@ Core Items:
 
          Fairness: Personal beliefs and biases should be avoided in any decision regarding the business. The company will ensure there is a fair chance for everyone to grow within the company.
 
-
          Diversity in the workplace: the company must strive for equality by hiring/employing workers of different genders, races, backgrounds, and social groups. Diversity also allows for various ideas and thinking patterns.
 
-
         Loyalty for commitments: Any and all disagreements should be taken care of away from customers/ public eyes. The company should respect the commitments and agreements made to employees. Employees are expected to be loyal to the company and promote the company in a positive light.
-
 
         Prioritizing customer needs: The company must offer the best services they are capable of based on the customers' needs. This could be done by offering a refund or trial period for the customer to ensure that the product is up to their standards. Establishes trust between the company and customers.
 
