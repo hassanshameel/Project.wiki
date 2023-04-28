@@ -24,7 +24,8 @@ software. Some of the programming languages that he has worked with are Java, C,
 He has further plans on studying about Artifical Intelligance and working in that sector. Artifical Intelligence is the next big 
 technological leap we are making, and so, it is interesting to work with them.
 
-<img src="https://user-images.githubusercontent.com/123199056/235033627-8bb391e5-1e92-406e-94a2-b1a52bc0af34.jpg" width="100" height="100">
+<img src="https://user-images.githubusercontent.com/123199056/235033627-8bb391e5-1e92-406e-94a2-b1a52bc0af34.jpg" width="300" height="400">
+
 Monique Martinez is currently enrolled at Cal State East Bay to get a Bachelor’s degree in Computer Science. Monique is proficient in various programming languages, such as C++, Python and HTML. In 2022, Monique completed a Cyber League summer camp that went over various Computer Science topics, such as: Networking, Cyber Ethics, Cryptography, Windows Security,and many others. Through her internship at Kaiser Permanente in 2016, Monique was able to improve her networking skills, along with improving her customer service skills. With the knowledge she received during the internship, Monique is well versed in client services and providing efficient communication, that can be very helpful when dealing with potential clients. Previously, she has volunteered at organizations, like Surtec and Turning Wheels for Kids, that provide wellness packages along with other necessities for families in need. Through her volunteer work, Monique has developed a passion for helping children and young adults learn and create new skills, involving Computer Science, so they can have as many choices as possible to improve their future.
 
 ## E.	Strategy – 
