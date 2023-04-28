@@ -19,6 +19,9 @@ Shameel Hassan is a Data Analyst at La Terra Fina. Prior to joining La Terra Fin
 
 Nataly Espinoza is a Computer Science major at California State University of East Bay. She is working towards earning her Bachelor’s degree and is estimated to graduate in the year 2026. Espinoza has spent a large portion of her life working with children in child care and understands developmental procedures exhibited by first-time learners of a variety of topics. Equally important, Espinoza has experience working in finance and understands budgeting and the importance of organization within business with both incoming and outgoing financial information. She is dedicated to the facilitation of the youth into higher education, particularly in the field of computer science and technology. Espinoza has served as a leader figure among a variety of groups campaigning for change in her community. 
 
+<img src ="https://user-images.githubusercontent.com/89313229/235052480-1a0cc807-f806-4a29-b369-b9cbe1695fd6.jpeg"
+width="270" height="400">
+
 Aman Ram is a Computer Science major at California State Universtiy East Bay. He has so far worked on all types of programming languages and computer
 software. Some of the programming languages that he has worked with are Java, C, C++, Python, HTML5, and Scheme. One of the most interesting aspects of his studies was learning about algorithms which dominate most of todays programs. 
 He has further plans on studying about Artifical Intelligance and working in that sector. Artifical Intelligence is the next big 
